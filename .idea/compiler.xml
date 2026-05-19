@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="AccountServiceProject" options="-parameters" />
+      <module name="AccountServiceProject.main" options="-parameters" />
+      <module name="AccountServiceProject.test" options="-parameters" />
+      <module name="OrchidServiceProject" options="-parameters" />
+      <module name="OrchidServiceProject.main" options="-parameters" />
+      <module name="OrchidServiceProject.test" options="-parameters" />
+      <module name="OrderServiceProject" options="-parameters" />
+      <module name="OrderServiceProject.main" options="-parameters" />
+      <module name="OrderServiceProject.test" options="-parameters" />
+    </option>
+  </component>
+</project>
